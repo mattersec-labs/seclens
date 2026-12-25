@@ -295,6 +295,8 @@ assets/         README images
 docs/           Documentation
 ```
 
+A Mattersec Labs benchmark, from the team behind MATT: https://www.matt.security
+
 ## Sponsors
 
 SecLens is sponsored by:
